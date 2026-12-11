@@ -1,0 +1,2 @@
+Model,N_Groups,Mean_Fold_R2,Std_Fold_R2,Mean_Fold_RMSE,Mean_Fold_MAE,OOF_R2,OOF_RMSE,OOF_MAE
+Random Forest (5-Fold GroupKFold),589,0.5748,0.0419,0.2156,0.0901,0.5904,0.227,0.0901

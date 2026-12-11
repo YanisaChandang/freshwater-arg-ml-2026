@@ -1,0 +1,6 @@
+Metric,Random Forest,XGBoost,Better Model
+Test R²,0.7123,0.7746,XGBoost
+Test RMSE,0.1562,0.1382,XGBoost
+Test MAE,0.0782,0.0709,XGBoost
+5-Fold CV R²,-,0.7004 (+/- 0.0658),XGBoost
+Top 1 Feature,Shigella dysenteriae,Klebsiella pneumoniae,-
