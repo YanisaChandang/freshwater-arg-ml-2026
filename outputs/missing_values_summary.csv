@@ -1,0 +1,399 @@
+column,dtype,missing_count,missing_pct
+Samples,object,0,0.0
+Geographic Location,object,0,0.0
+GBD Location,object,0,0.0
+WDI Location,object,0,0.0
+Region,object,0,0.0
+Year,int64,0,0.0
+Sample Collection Date,object,0,0.0
+Latitude,float64,0,0.0
+Longitude,float64,0,0.0
+Economy,int64,0,0.0
+source_file,object,0,0.0
+T2M_mean,float64,0,0.0
+T2M_MAX_mean,float64,0,0.0
+T2M_MIN_mean,float64,0,0.0
+query_year,int64,0,0.0
+nasa_status,object,0,0.0
+WDI Class,object,0,0.0
+aminoglycoside,float64,0,0.0
+antibacterial_fatty_acid,float64,0,0.0
+bacitracin,float64,0,0.0
+beta_lactam,float64,0,0.0
+bicyclomycin,float64,0,0.0
+bleomycin,float64,0,0.0
+chloramphenicol,float64,0,0.0
+defensin,float64,0,0.0
+factumycin,float64,0,0.0
+florfenicol,float64,0,0.0
+fosfomycin,float64,0,0.0
+fusidic_acid,float64,0,0.0
+macrolide-lincosamide-streptogramin,float64,0,0.0
+multidrug,float64,0,0.0
+mupirocin,float64,0,0.0
+novobiocin,float64,0,0.0
+other_peptide_antibiotics,float64,0,0.0
+pleuromutilin_tiamulin,float64,0,0.0
+polymyxin,float64,0,0.0
+puromycin,float64,0,0.0
+quinolone,float64,0,0.0
+rifamycin,float64,0,0.0
+streptothricin,float64,0,0.0
+sulfonamide,float64,0,0.0
+tetracenomycin_C,float64,0,0.0
+tetracycline,float64,0,0.0
+trimethoprim,float64,0,0.0
+tunicamycin,float64,0,0.0
+vancomycin,float64,0,0.0
+Capnocytophaga gingivalis,float64,0,0.0
+Capnocytophaga ochracea,float64,0,0.0
+Capnocytophaga sputigena,float64,0,0.0
+Proteus penneri,float64,0,0.0
+Acinetobacter nosocomialis,float64,0,0.0
+Neisseria oralis,float64,0,0.0
+Pseudoramibacter alactolyticus,float64,0,0.0
+Paracoccidioides brasiliensis,float64,0,0.0
+Finegoldia magna,float64,0,0.0
+Peptostreptococcus anaerobius,float64,0,0.0
+Providencia alcalifaciens,float64,0,0.0
+Staphylococcus aureus,float64,0,0.0
+Staphylococcus epidermidis,float64,0,0.0
+Staphylococcus haemolyticus,float64,0,0.0
+Staphylococcus warneri,float64,0,0.0
+Blastocystis hominis,float64,0,0.0
+Streptococcus gordonii,float64,0,0.0
+Streptococcus salivarius,float64,0,0.0
+Streptococcus sanguinis,float64,0,0.0
+Streptococcus suis,float64,0,0.0
+Streptococcus mutans,float64,0,0.0
+Streptococcus sobrinus,float64,0,0.0
+Streptococcus agalactiae,float64,0,0.0
+Streptococcus pneumoniae,float64,0,0.0
+Streptococcus pyogenes,float64,0,0.0
+Streptococcus anginosus,float64,0,0.0
+Streptococcus canis,float64,0,0.0
+Streptococcus equinus,float64,0,0.0
+Streptococcus equi,float64,0,0.0
+Burkholderia mallei,float64,0,0.0
+Streptococcus intermedius,float64,0,0.0
+Streptococcus uberis,float64,0,0.0
+Enterococcus faecalis,float64,0,0.0
+Enterococcus faecium,float64,0,0.0
+Enterococcus hirae,float64,0,0.0
+Aerococcus viridans,float64,0,0.0
+Borreliella burgdorferi,float64,0,0.0
+Bacillus anthracis,float64,0,0.0
+Bacillus cereus,float64,0,0.0
+Heyndrickxia coagulans,float64,0,0.0
+Borrelia hermsii,float64,0,0.0
+Bacillus licheniformis,float64,0,0.0
+Bacillus mycoides,float64,0,0.0
+Borrelia turicatae,float64,0,0.0
+Bacillus subtilis,float64,0,0.0
+Bacillus thuringiensis,float64,0,0.0
+Filifactor alocis,float64,0,0.0
+Paraclostridium bifermentans,float64,0,0.0
+Clostridium botulinum,float64,0,0.0
+Clostridium butyricum,float64,0,0.0
+Clostridioides difficile,float64,0,0.0
+Hathewaya histolytica,float64,0,0.0
+Clostridium perfringens,float64,0,0.0
+Clostridium septicum,float64,0,0.0
+Paraclostridium sordellii,float64,0,0.0
+Clostridium sporogenes,float64,0,0.0
+Clostridium tetani,float64,0,0.0
+Clostridium fallax,float64,0,0.0
+Clostridium novyi,float64,0,0.0
+Thomasclavelia ramosa,float64,0,0.0
+Clostridium tertium,float64,0,0.0
+Clostridium baratii,float64,0,0.0
+Treponema denticola,float64,0,0.0
+Enterobacter hormaechei,float64,0,0.0
+Megamonas hypermegale,float64,0,0.0
+Treponema pallidum,float64,0,0.0
+Aspergillus nidulans,float64,0,0.0
+Listeria ivanovii,float64,0,0.0
+Listeria monocytogenes,float64,0,0.0
+Erysipelothrix rhusiopathiae,float64,0,0.0
+Actinomyces naeslundii,float64,0,0.0
+Actinomyces israelii,float64,0,0.0
+Schaalia odontolytica,float64,0,0.0
+Bifidobacterium dentium,float64,0,0.0
+Corynebacterium diphtheriae,float64,0,0.0
+Corynebacterium pseudotuberculosis,float64,0,0.0
+Corynebacterium xerosis,float64,0,0.0
+Leptospira interrogans,float64,0,0.0
+Eubacterium limosum,float64,0,0.0
+Leptospira borgpetersenii,float64,0,0.0
+Arachnia propionica,float64,0,0.0
+Mycobacterium avium,float64,0,0.0
+Mycolicibacterium fortuitum,float64,0,0.0
+Mycobacterium kansasii,float64,0,0.0
+Mycobacterium leprae,float64,0,0.0
+Mycolicibacterium smegmatis,float64,0,0.0
+Mycobacterium tuberculosis,float64,0,0.0
+Mycobacterium gordonae,float64,0,0.0
+Mycobacterium malmoense,float64,0,0.0
+Mycobacterium scrofulaceum,float64,0,0.0
+Mycobacterium szulgai,float64,0,0.0
+Mycobacterium xenopi,float64,0,0.0
+Mycobacterium ulcerans,float64,0,0.0
+Nocardia otitidiscaviarum,float64,0,0.0
+Nocardia asteroides,float64,0,0.0
+Saccharomonospora viridis,float64,0,0.0
+Campylobacter coli,float64,0,0.0
+Campylobacter fetus,float64,0,0.0
+Campylobacter jejuni,float64,0,0.0
+Campylobacter concisus,float64,0,0.0
+Campylobacter curvus,float64,0,0.0
+Campylobacter lari,float64,0,0.0
+Campylobacter rectus,float64,0,0.0
+Tropheryma whipplei,float64,0,0.0
+Gordonia bronchialis,float64,0,0.0
+Campylobacter sputorum,float64,0,0.0
+Tsukamurella paurometabola,float64,0,0.0
+Mycoplasmoides genitalium,float64,0,0.0
+Metamycoplasma hominis,float64,0,0.0
+Helicobacter pylori,float64,0,0.0
+Mycoplasmoides pneumoniae,float64,0,0.0
+Helicobacter cinaedi,float64,0,0.0
+Ureaplasma urealyticum,float64,0,0.0
+Helicobacter fennelliae,float64,0,0.0
+Brucella abortus,float64,0,0.0
+Francisella tularensis.1,float64,0,0.0
+Gardnerella vaginalis,float64,0,0.0
+Cardiobacterium hominis,float64,0,0.0
+Staphylococcus lugdunensis,float64,0,0.0
+Streptococcus mitis,float64,0,0.0
+Campylobacter upsaliensis,float64,0,0.0
+Legionella anisa,float64,0,0.0
+Acinetobacter lwoffii,float64,0,0.0
+Bacteroides eggerthii,float64,0,0.0
+Tannerella forsythia,float64,0,0.0
+Bacteroides ovatus,float64,0,0.0
+Odoribacter splanchnicus,float64,0,0.0
+Porphyromonas asaccharolytica,float64,0,0.0
+Porphyromonas endodontalis,float64,0,0.0
+Prevotella bivia,float64,0,0.0
+Segatella buccae,float64,0,0.0
+Prevotella disiens,float64,0,0.0
+Prevotella intermedia,float64,0,0.0
+Prevotella melaninogenica,float64,0,0.0
+Prevotella nigrescens,float64,0,0.0
+Prevotella veroralis,float64,0,0.0
+Cronobacter sakazakii,float64,0,0.0
+Serratia proteamaculans,float64,0,0.0
+Yersinia kristensenii,float64,0,0.0
+Leptospira noguchii,float64,0,0.0
+Capnocytophaga canimorsus,float64,0,0.0
+Arcanobacterium haemolyticum,float64,0,0.0
+Clavibacter michiganensis,float64,0,0.0
+Neisseria subflava,float64,0,0.0
+Burkholderia pseudomallei,float64,0,0.0
+Pseudomonas aeruginosa,float64,0,0.0
+Salmonella enterica,float64,0,0.0
+Burkholderia cepacia,float64,0,0.0
+Mycobacterium haemophilum,float64,0,0.0
+Staphylococcus saprophyticus,float64,0,0.0
+Gemella morbillorum,float64,0,0.0
+Moraxella ovis,float64,0,0.0
+Brucella melitensis,float64,0,0.0
+Brucella suis,float64,0,0.0
+Veillonella parvula,float64,0,0.0
+Vibrio furnissii,float64,0,0.0
+Borrelia crocidurae,float64,0,0.0
+Sporothrix schenckii,float64,0,0.0
+Ralstonia pickettii.1,float64,0,0.0
+Anaerococcus lactolyticus,float64,0,0.0
+Parvimonas micra,float64,0,0.0
+Anaerococcus prevotii,float64,0,0.0
+Anaerococcus vaginalis,float64,0,0.0
+Burkholderia glumae,float64,0,0.0
+Faucicola osloensis,float64,0,0.0
+Streptobacillus moniliformis,float64,0,0.0
+Mogibacterium timidum,float64,0,0.0
+Citrobacter amalonaticus,float64,0,0.0
+Rickettsia sibirica,float64,0,0.0
+Helicobacter heilmannii,float64,0,0.0
+Bilophila wadsworthia,float64,0,0.0
+Corynebacterium bovis,float64,0,0.0
+Mycobacteroides abscessus,float64,0,0.0
+Clavispora lusitaniae,float64,0,0.0
+Nocardia brasiliensis,float64,0,0.0
+Nocardia farcinica,float64,0,0.0
+Nocardia nova,float64,0,0.0
+Corynebacterium pseudodiphtheriticum,float64,0,0.0
+Enterococcus casseliflavus,float64,0,0.0
+Rickettsia honei,float64,0,0.0
+Corynebacterium afermentans,float64,0,0.0
+Corynebacterium jeikeium,float64,0,0.0
+Corynebacterium macginleyi,float64,0,0.0
+Photobacterium damselae,float64,0,0.0
+Corynebacterium minutissimum,float64,0,0.0
+Bartonella henselae,float64,0,0.0
+Veillonella atypica,float64,0,0.0
+Veillonella dispar,float64,0,0.0
+Acinetobacter johnsonii,float64,0,0.0
+Acinetobacter junii,float64,0,0.0
+Acinetobacter radioresistens,float64,0,0.0
+Stenotrophomonas maltophilia,float64,0,0.0
+Leptotrichia buccalis,float64,0,0.0
+Sutterella wadsworthensis,float64,0,0.0
+Borrelia duttonii,float64,0,0.0
+Cronobacter turicensis,float64,0,0.0
+Porphyromonas catoniae,float64,0,0.0
+Candida dubliniensis,float64,0,0.0
+Rickettsia felis,float64,0,0.0
+Corynebacterium amycolatum,float64,0,0.0
+Corynebacterium propinquum,float64,0,0.0
+Corynebacterium striatum,float64,0,0.0
+Corynebacterium urealyticum,float64,0,0.0
+Borrelia recurrentis,float64,0,0.0
+Legionella pneumophila,float64,0,0.0
+Legionella longbeachae,float64,0,0.0
+Granulicatella adiacens,float64,0,0.0
+Parabacteroides merdae,float64,0,0.0
+Bacteroides stercoris,float64,0,0.0
+Acinetobacter baumannii,float64,0,0.0
+Acinetobacter calcoaceticus,float64,0,0.0
+Moraxella bovis,float64,0,0.0
+Bacteroides caccae,float64,0,0.0
+Moraxella lacunata,float64,0,0.0
+Moraxella nonliquefaciens,float64,0,0.0
+Moraxella catarrhalis,float64,0,0.0
+Neisseria flavescens,float64,0,0.0
+Neisseria gonorrhoeae,float64,0,0.0
+Neisseria meningitidis,float64,0,0.0
+Neisseria mucosa,float64,0,0.0
+Neisseria sicca,float64,0,0.0
+Saccharomyces cerevisiae,float64,0,0.0
+Neisseria elongata,float64,0,0.0
+Kingella denitrificans,float64,0,0.0
+Histoplasma capsulatum,float64,0,0.0
+Blastomyces dermatitidis,float64,0,0.0
+Kingella kingae,float64,0,0.0
+Aspergillus clavatus,float64,0,0.0
+Aspergillus flavus,float64,0,0.0
+Aspergillus niger,float64,0,0.0
+Aspergillus oryzae,float64,0,0.0
+Bordetella parapertussis,float64,0,0.0
+Bordetella pertussis,float64,0,0.0
+Cryptococcus neoformans,float64,0,0.0
+Prevotella dentalis,float64,0,0.0
+Actinomyces gerencseriae,float64,0,0.0
+Enterococcus mundtii,float64,0,0.0
+Cronobacter universalis,float64,0,0.0
+Eikenella corrodens,float64,0,0.0
+Citrobacter koseri,float64,0,0.0
+Salmonella bongori,float64,0,0.0
+Candida albicans,float64,0,0.0
+Nakaseomyces glabratus,float64,0,0.0
+Candida parapsilosis,float64,0,0.0
+Candida tropicalis,float64,0,0.0
+Enterobacter cloacae,float64,0,0.0
+Coccidioides immitis,float64,0,0.0
+Trichophyton rubrum,float64,0,0.0
+Escherichia coli,float64,0,0.0
+Trypanosoma brucei,float64,0,0.0
+Trypanosoma cruzi,float64,0,0.0
+Klebsiella oxytoca,float64,0,0.0
+Trichomonas vaginalis,float64,0,0.0
+Klebsiella pneumoniae,float64,0,0.0
+Acanthamoeba castellanii,float64,0,0.0
+Entamoeba histolytica,float64,0,0.0
+Naegleria fowleri,float64,0,0.0
+Burkholderia thailandensis,float64,0,0.0
+Cryptosporidium parvum,float64,0,0.0
+Toxoplasma gondii.1,float64,0,0.0
+Proteus mirabilis,float64,0,0.0
+Proteus vulgaris,float64,0,0.0
+Providencia rettgeri,float64,0,0.0
+Providencia stuartii,float64,0,0.0
+Serratia marcescens,float64,0,0.0
+Enterobacter asburiae,float64,0,0.0
+Serratia ficaria,float64,0,0.0
+Serratia odorifera,float64,0,0.0
+Shigella boydii,float64,0,0.0
+Shigella dysenteriae,float64,0,0.0
+Shigella flexneri,float64,0,0.0
+Shigella sonnei,float64,0,0.0
+Yersinia enterocolitica,float64,0,0.0
+Yersinia pestis,float64,0,0.0
+Yersinia pseudotuberculosis,float64,0,0.0
+Edwardsiella tarda,float64,0,0.0
+Aeromonas hydrophila,float64,0,0.0
+Aeromonas salmonicida,float64,0,0.0
+Aeromonas sobria,float64,0,0.0
+Aeromonas caviae,float64,0,0.0
+Corynebacterium ulcerans,float64,0,0.0
+Vibrio alginolyticus,float64,0,0.0
+Vibrio cholerae,float64,0,0.0
+Vibrio harveyi,float64,0,0.0
+Vibrio parahaemolyticus,float64,0,0.0
+Vibrio vulnificus,float64,0,0.0
+Vibrio mimicus,float64,0,0.0
+Vibrio fluvialis,float64,0,0.0
+Citrobacter farmeri,float64,0,0.0
+Enterobacter cancerogenus,float64,0,0.0
+Plesiomonas shigelloides,float64,0,0.0
+Aggregatibacter actinomycetemcomitans,float64,0,0.0
+Enterococcus raffinosus,float64,0,0.0
+Actinobacillus pleuropneumoniae,float64,0,0.0
+Actinobacillus equuli,float64,0,0.0
+Actinobacillus lignieresii,float64,0,0.0
+Actinobacillus ureae,float64,0,0.0
+Haemophilus influenzae,float64,0,0.0
+Haemophilus parainfluenzae,float64,0,0.0
+Aggregatibacter aphrophilus,float64,0,0.0
+Haemophilus parahaemolyticus,float64,0,0.0
+Collinsella aerofaciens,float64,0,0.0
+Aspergillus fumigatus,float64,0,0.0
+Pasteurella multocida,float64,0,0.0
+Pasteurella canis,float64,0,0.0
+Mannheimia haemolytica,float64,0,0.0
+Hoylesella enoeca,float64,0,0.0
+Malassezia globosa,float64,0,0.0
+Malassezia restricta,float64,0,0.0
+Malassezia sympodialis,float64,0,0.0
+Streptococcus constellatus,float64,0,0.0
+Bartonella bacilliformis,float64,0,0.0
+Coxiella burnetii,float64,0,0.0
+Rickettsia conorii,float64,0,0.0
+Rickettsia prowazekii,float64,0,0.0
+Rickettsia rickettsii,float64,0,0.0
+Orientia tsutsugamushi,float64,0,0.0
+Rickettsia typhi,float64,0,0.0
+Rickettsia akari,float64,0,0.0
+Bartonella quintana,float64,0,0.0
+Bartonella elizabethae,float64,0,0.0
+Delftia acidovorans,float64,0,0.0
+Chlamydia trachomatis,float64,0,0.0
+Bacteroides fragilis,float64,0,0.0
+Bacteroides thetaiotaomicron,float64,0,0.0
+Bacteroides uniformis,float64,0,0.0
+Phocaeicola vulgatus,float64,0,0.0
+Centipeda periodontii,float64,0,0.0
+Parabacteroides distasonis,float64,0,0.0
+Campylobacter gracilis,float64,0,0.0
+Trichosporon asahii,float64,0,0.0
+Campylobacter ureolyticus,float64,0,0.0
+Serratia plymuthica,float64,0,0.0
+Chlamydia psittaci,float64,0,0.0
+Chlamydia pneumoniae,float64,0,0.0
+Chlamydia muridarum,float64,0,0.0
+Porphyromonas gingivalis,float64,0,0.0
+Hoylesella loescheii,float64,0,0.0
+Eggerthella lenta,float64,0,0.0
+Fusobacterium nucleatum,float64,0,0.0
+Fusobacterium varium,float64,0,0.0
+Achromobacter xylosoxidans,float64,0,0.0
+Fusobacterium necrophorum,float64,0,0.0
+Fusobacterium periodonticum,float64,0,0.0
+Cyclospora cayetanensis,float64,0,0.0
+Cladophialophora bantiana,float64,0,0.0
+Lwoffella lincolnii,float64,0,0.0
+Oligella urethralis,float64,0,0.0
+Acidaminococcus fermentans,float64,0,0.0
+Ehrlichia chaffeensis,float64,0,0.0
+Anaplasma phagocytophilum,float64,0,0.0
+Burkholderia cenocepacia,float64,0,0.0
