@@ -1,0 +1,2 @@
+Model,N_Groups,Mean_Fold_R2,Std_Fold_R2,Mean_Fold_RMSE,Mean_Fold_MAE,OOF_R2,OOF_RMSE,OOF_MAE
+XGBoost (5-Fold GroupKFold),589,0.6035,0.0533,0.2077,0.0849,0.6195,0.2188,0.0849
