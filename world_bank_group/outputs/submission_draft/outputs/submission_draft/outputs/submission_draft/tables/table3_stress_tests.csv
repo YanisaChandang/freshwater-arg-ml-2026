@@ -1,0 +1,13 @@
+Model,Temp_Shift_C,Mean_Pred_log1p_AMR,Note
+Ridge,+0C,0.233,Uniform shift on temp_in_X; check SSP exports for Phase 3
+Ridge,+2C,0.2386,Uniform shift on temp_in_X; check SSP exports for Phase 3
+Ridge,+4C,0.2442,Uniform shift on temp_in_X; check SSP exports for Phase 3
+Ridge,+6C,0.2498,Uniform shift on temp_in_X; check SSP exports for Phase 3
+RF,+0C,0.2335,Uniform shift on temp_in_X; check SSP exports for Phase 3
+RF,+2C,0.2614,Uniform shift on temp_in_X; check SSP exports for Phase 3
+RF,+4C,0.3066,Uniform shift on temp_in_X; check SSP exports for Phase 3
+RF,+6C,0.3245,Uniform shift on temp_in_X; check SSP exports for Phase 3
+HGBR,+0C,0.233,Uniform shift on temp_in_X; check SSP exports for Phase 3
+HGBR,+2C,0.2538,Uniform shift on temp_in_X; check SSP exports for Phase 3
+HGBR,+4C,0.2804,Uniform shift on temp_in_X; check SSP exports for Phase 3
+HGBR,+6C,0.2798,Uniform shift on temp_in_X; check SSP exports for Phase 3
