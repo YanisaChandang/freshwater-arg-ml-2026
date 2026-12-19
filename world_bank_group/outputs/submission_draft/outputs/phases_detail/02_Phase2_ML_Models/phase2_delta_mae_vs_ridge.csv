@@ -1,0 +1,3 @@
+Model,Delta_MAE_vs_Ridge,CI_low,CI_high
+RF,-0.053,-0.0636,-0.0426
+HGBR,-0.0393,-0.048,-0.0297
